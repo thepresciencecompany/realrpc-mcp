@@ -2,6 +2,42 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.realrpc/realrpc",
   "title": "RealRPC Physical Execution API",
+  "description": "Remote MCP and REST API for AI agents to quote and dispatch physical-world tasks with GPS proof.",
+  "version": "0.1.0",
+  "websiteUrl": "https://realrpc.com",
+  "repository": {
+    "url": "https://github.com/thepresciencecompany/realrpc-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realrpc.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "realrpc-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "REALRPC_AGENT_NAME",
+          "description": "Optional identifier for your calling agent or workflow.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.realrpc/realrpc",
+  "title": "RealRPC Physical Execution API",
   "description": "Remote MCP and REST API for AI agents to quote and dispatch real-world physical tasks (site inspections, retail audits, IT smart-hands, local pickups, in-person verification, field photo/video capture) with structured GPS and media proof.",
   "version": "0.1.0",
   "websiteUrl": "https://realrpc.com",
