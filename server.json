@@ -1,5 +1,23 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thepresciencecompany/realrpc-mcp",
+  "title": "RealRPC Physical Execution API",
+  "description": "Remote MCP and REST API for AI agents to quote and dispatch physical-world tasks with GPS proof.",
+  "version": "0.1.0",
+  "websiteUrl": "https://realrpc.com",
+  "repository": {
+    "url": "https://github.com/thepresciencecompany/realrpc-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realrpc.com/mcp"
+    }
+  ]
+}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.realrpc/realrpc",
   "title": "RealRPC Physical Execution API",
   "description": "Remote MCP and REST API for AI agents to quote and dispatch physical-world tasks with GPS proof.",
