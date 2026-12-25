@@ -1,0 +1,45 @@
+{
+  "name": "realrpc-mcp",
+  "version": "0.1.0",
+  "mcpName": "com.realrpc/realrpc",
+  "description": "MCP server for RealRPC: dispatch real-world physical tasks (site inspections, retail audits, IT smart-hands, local pickups, in-person verification, field capture) from any AI agent.",
+  "type": "module",
+  "bin": {
+    "realrpc-mcp": "bin/realrpc-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/realrpc-mcp.js",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-agents",
+    "human-in-the-loop",
+    "physical-world",
+    "field-operations",
+    "site-inspection",
+    "retail-audit",
+    "smart-hands",
+    "realrpc"
+  ],
+  "homepage": "https://realrpc.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thepresciencecompany/realrpc-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thepresciencecompany/realrpc-mcp/issues"
+  },
+  "license": "MIT"
+}
