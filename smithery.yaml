@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      agentName:
+        type: string
+        title: Agent Name
+        description: Optional identifier for your agent or workflow (sent via X-Agent-Name).
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "realrpc-mcp"],
+      env: config.agentName ? { REALRPC_AGENT_NAME: config.agentName } : {}
+    })
